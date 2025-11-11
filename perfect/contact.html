@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | SamJoy’s Bakeshop</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="container">
+      <div class="navbar">
+        <div class="logo">
+          <img src="logo.png" width="125px">
+        </div>
+        <nav>
+          <ul id="MenuItems">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+        <img src="men.png" class="men" onclick="menutoggle()">
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-page">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-2 contact-info">
+          <h2>Get in Touch</h2>
+          <p>We’d love to hear from you! Whether you’re craving our<br> sweet treats or have a question, feel free to reach out.</p>
+
+          <div class="info">
+            <p><i class="fa fa-map-marker"></i> Poblacion, Cordova, Cebu</p>
+            <p><i class="fa fa-envelope"></i> samjoybakeshop@gmail.com</p>
+            <p><i class="fa fa-phone"></i> +63 967 459 4134</p>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.facebook.com/lopezcj12345"><i class="fa fa-facebook"></i></a>
+            <a href="https://www.instagram.com/444topher/"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="col-2">
+          <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-bottom">
+    <p>2025 SamJoy’s Bakeshop | All Rights Reserved</p>
+  </div>
+
+  <script>
+    var MenuItems = document.getElementById("MenuItems");
+    MenuItems.style.maxHeight = "0px";
+    function menutoggle(){
+      if(MenuItems.style.maxHeight == "0px"){
+        MenuItems.style.maxHeight = "200px";
+      } else {
+        MenuItems.style.maxHeight = "0px";
+      }
+    }
+  </script>
+</body>
+</html>
